@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Immigration and Deportation Related Death Tracker</title>
+    <link>https://alihart-writes.github.io/fatality-tracker/</link>
+    <description>Dated evidence-schedule releases from Ali Hart’s Immigration and Deportation Related Death Tracker. This feed is not a live alert service.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 06:35:00 GMT</lastBuildDate>
+    <generator>The Autonomous Archive</generator>
+    <atom:link href="https://alihart-writes.github.io/fatality-tracker/feed.xml" rel="self" type="application/rss+xml" />
+<item><title>Master-register snapshot — 11 December 2026</title><link>https://alihart-writes.github.io/fatality-tracker/#register</link><guid isPermaLink="false">iad-master-snapshot-2026-12-11</guid><pubDate>Fri, 11 Dec 2026 06:35:00 GMT</pubDate><description>555 represented deaths across 306 included records. Includes enforcement encounters, post-release and post-deportation outcomes, foreign custody, nexus, maritime and mass-casualty categories. Missing people are excluded. Research inclusion and preliminary legal screening do not establish causation or unlawfulness.</description></item>
+    <item>
+      <title>Case evidence schedule snapshot — 18 November 2026</title>
+      <link>https://alihart-writes.github.io/fatality-tracker/#register</link>
+      <guid isPermaLink="false">iad-evidence-schedule-snapshot-2026-11-18</guid>
+      <pubDate>Wed, 02 Dec 2026 15:54:46 GMT</pubDate>
+      <category>Evidence schedule</category>
+      <description><![CDATA[The tracker’s published schedule is dated 18 November 2026 and contains 279 case assessments representing 528 reported or presumed deaths across seven navigation categories. These figures are research-schedule totals, not 528 independently verified deaths or findings of unlawful killing. The site is a dated snapshot and does not sync automatically with the master workbook. Download the <a href="https://alihart-writes.github.io/fatality-tracker/case-evidence-schedule.csv">case evidence schedule</a>.]]></description>
+    </item>
+  </channel>
+</rss>
