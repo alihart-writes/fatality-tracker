@@ -1,7 +1,7 @@
 # The Autonomous Archive — Fatality Tracker
 
-December 18, 2026 master-authoritative evidence update. Verified 560 represented fatalities across 311 included records, and 268 maritime/interdiction fatality units. December 12 PDF and report text remain historical editions.
+18 December 2026 revised release: 562 represented fatalities across 313 included records; 268 maritime/interdiction units. Includes Olivia Kim Quinn (confirmed death; enforcement nexus unresolved) and Yosel García (provisional). Current report: IAD_Fatality_Evidence_Report_2026-12-18.pdf. Historical editions retained.
 
-Upload the contents of this ZIP (not the ZIP itself) to the root of alihart-writes/fatality-tracker, replacing matching files. For this release the changed files are index.html, data.json, case-evidence-schedule.csv, feed.xml, fatality-evidence.html, research.html and README.md. Commit the changes and wait for Pages deployment.
+Upload the contents of this ZIP (not the ZIP itself) to the root of alihart-writes/fatality-tracker, replacing matching files. Commit and wait for GitHub Pages deployment.
 
 https://alihart-writes.github.io/fatality-tracker/

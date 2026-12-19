@@ -25,5 +25,14 @@
     "sha256": "995e94fada8a1957099f677fc58eaa1639a87198ee3ee5a54c449f2ed906e0e2",
     "date": "18 December 2026",
     "note": "Five selected developments, not five new fatalities. This briefing did not inspect the current tracker, reconcile its case statuses or calculate a new total."
+  },
+  {
+    "slug": "fatality-evidence-current",
+    "title": "Fatality evidence review — updated edition",
+    "source_filename": "IAD_Fatality_Evidence_Report_2026-12-18.pdf",
+    "pages": 178,
+    "sha256": "3288e3c3e4a866d25470c4e41af79bbc8643a1fdf530c97fae81ffda0570cfdd",
+    "date": "18 December 2026",
+    "note": "562 represented deaths across 313 included records; preliminary legal screening."
   }
 ]
