@@ -1,54 +1,19 @@
-# Publish the Fatality Tracker on GitHub Pages
+# Fatality Tracker: research corpus edition
 
-Prepared from the current published tracker website. Data snapshot: 11 December 2026, 306 included records representing 555 deaths. The counts include aggregates and presumed deaths; the website preserves the existing qualifications and preliminary assessments. This export does not update the research or reverify source claims.
+Updated 18 December 2026. The register remains its 11 December snapshot (555 represented deaths across 306 included records). The research section adds three complete publications, spanning 165 source pages, with full-text search, a reading guide, source links and original PDFs. Research-report entry counts have not been substituted for the master headline.
 
-## Upload and publish
+## Update the existing GitHub Pages site
 
-1. Sign into GitHub using your alihart-writes account.
-2. Create a new public repository named **fatality-tracker**. Add a README when creating it so the main branch exists.
-3. Download the ZIP and extract it first. On iPhone, save it to Files and tap the ZIP to extract it.
-4. Open the repository in Safari. If needed choose Request Desktop Website from Safari’s page menu.
-5. Select **Add file → Upload files**. Open the extracted folder and select its contents. Upload the actual files, not the ZIP or the enclosing folder. index.html must be at the top level, beside app.js and data.json.
-6. Select **Commit changes**. If prompted about README.md, use the README from this package.
-7. Open **Settings → Pages**. Under Build and deployment choose **Deploy from a branch**. Select **main** and **/(root)**, then **Save**.
-8. Wait for deployment to finish. Settings → Pages will show the published link and a Visit site button.
+1. Extract this ZIP in Files.
+2. Open the alihart-writes/fatality-tracker repository on GitHub.
+3. Upload the extracted contents at the repository root, replacing matching files. Keep the research folder and all its subfolders intact. Do not upload just the ZIP.
+4. Commit the changes. Existing Pages settings (main branch, root folder) can stay as they are.
+5. After deployment, open https://alihart-writes.github.io/fatality-tracker/research/index.html
 
-Expected address with those account/repository names:
-https://alihart-writes.github.io/fatality-tracker/
+The website remains buildless. Keep data.json, app.js, style.css and index.html at repository root. The research folder contains the reading pages, search scripts/index, CSS and originals folder. If your mobile file picker cannot preserve a folder, use GitHub Desktop or a computer to upload this folder structure; selecting only the files inside research and placing them at repository root will break the links.
 
-This is a planned address, not a site already published by this export.
+## Publication scope
 
-## Files
+International report: file edition 15 December, cover and substantive update 12 December; 308 document entries, not a revised mortality total. Fatality evidence review: revised 12 December, data through 11 December. Weekly briefing: 18 December, five selected developments, no new total. Source links are inherited from the reports, not newly verified by the conversion. Original PDFs preserve figures and exact layout. manifest.json records the original PDF SHA-256 digests.
 
-- index.html — website page
-- style.css — styling and responsive layout
-- app.js — search, category filters, pagination and case details
-- data.json — public records used by the page
-- case-evidence-schedule.csv — downloadable public data
-- feed.xml — RSS snapshot announcements
-- .nojekyll — disables Jekyll processing (optional for these plain files if your upload picker hides it)
-- README.md — these instructions
-
-No package installation, token, API key or build command is needed. Keep all these files in the same repository folder. Opening index.html directly from Files may prevent the browser from loading data.json; use the published website to view the register.
-
-## If you choose another repository name or account
-
-The website’s CSS, script, data, download and RSS button links are relative and work under another repository name. In feed.xml, replace every occurrence of https://alihart-writes.github.io/fatality-tracker with your actual published site address (without a trailing slash). The RSS self-link and entry links will then point to the correct site.
-
-Substack and the other archive links still lead to their original sites.
-
-## Future updates
-
-This is a standalone snapshot. It does not sync automatically with Google Sheets or the ChatGPT-hosted website. To update it, reconcile the new data and replace data.json and the CSV together; also update the displayed date, counts, methodology and feed.xml. Keep earlier RSS items as history. The included CSV filename is retained for compatibility with the existing website.
-
-## Troubleshooting
-
-- A 404 usually means Pages is still deploying or the selected branch/folder is wrong.
-- If the page displays but records do not load, check that data.json and app.js are beside index.html and that their filenames match exactly.
-- If you see only a README, check that index.html was uploaded at repository root, not inside another folder.
-- Search and filters operate in the browser; no server database is required.
-
-Official GitHub guide:
-https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-Research by Ali Hart / The Autonomous Archive. No additional licensing terms are imposed by this export; linked third-party source material retains its own rights.
+The HTML corpus contains the full saved text with page references; tables preserve their layout in horizontally scrollable text. The source files and workbooks were not modified. No automatic GitHub or workbook syncing is configured.
