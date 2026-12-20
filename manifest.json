@@ -34,32 +34,5 @@
     "sha256": "3288e3c3e4a866d25470c4e41af79bbc8643a1fdf530c97fae81ffda0570cfdd",
     "date": "18 December 2026",
     "note": "562 represented deaths across 313 included records; preliminary legal screening."
-  },
-  {
-    "slug": "fatality-evidence-current-2026-12-19",
-    "title": "Fatality evidence report — revised edition",
-    "source_filename": "IAD_Fatality_Evidence_Report_2026-12-19.pdf",
-    "pages": 185,
-    "sha256": "73d9ef4cdb7e1de99c8191118c846994063eb12906918ea3950d4d2e48b744ab",
-    "date": "19 December 2026",
-    "note": "577 represented fatalities across 328 included records. Provisional scope revisions, with preceding dated edition preserved as historical appendix."
-  },
-  {
-    "slug": "weekly-briefing-current-2026-12-19",
-    "title": "Death tracker evidence briefing — revised edition",
-    "source_filename": "Death_Tracker_Evidence_Briefing_2026-12-19.pdf",
-    "pages": 14,
-    "sha256": "a57a85d0dae235bbe170ebb8b3154666c6d3d2c447fa0352fac0794febd1dd1b",
-    "date": "19 December 2026",
-    "note": "577 represented fatalities across 328 included records. Provisional scope revisions, with preceding dated edition preserved as historical appendix."
-  },
-  {
-    "slug": "international-report-current-2026-12-19",
-    "title": "International human rights report — revised edition",
-    "source_filename": "International_Human_Rights_Report_Updated_2026-12-19.pdf",
-    "pages": 123,
-    "sha256": "c9a4f3cd740a121a3cf278eb7243093dbd4c5c2a866307954d57031575b04961",
-    "date": "19 December 2026",
-    "note": "577 represented fatalities across 328 included records. Provisional scope revisions, with preceding dated edition preserved as historical appendix."
   }
 ]
