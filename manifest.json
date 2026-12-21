@@ -3,36 +3,55 @@
     "slug": "international-report",
     "title": "Deaths across immigration and deportation systems",
     "source_filename": "International_Human_Rights_Report_Updated_2026-12-15.pdf",
-    "pages": 116,
-    "sha256": "a0bb208be447dbaee30a8a2497a798e0bf1824a907ae457330dea361cf0d379c",
-    "date": "International report · file edition 15 December 2026",
-    "note": "Draft for international human-rights review. The cover and substantive evidence update are dated 12 December; the file edition and running footers are dated 15 December. Its 308 case entries are document entries, not a deduplicated death total."
+    "pages": 120,
+    "sha256": "f12ff19669d3ce1b4b9a2bf8228fb46d9c2c9dac2b268c569f956ac93d62c1af",
+    "date": "Published 21 December 2026",
+    "note": "Draft for international human-rights review. The cover and substantive evidence update are dated 12 December; the file edition and running footers are dated 15 December. Its 308 case entries are document entries, not a deduplicated death total. RESEARCH UPDATE supplement dated 21 December 2026 precedes the historical original; original page numbers remain printed.",
+    "original_edition_date": "International report · file edition 15 December 2026",
+    "publication_date": "2026-12-21"
   },
   {
     "slug": "fatality-evidence",
     "title": "Fatality evidence review",
     "source_filename": "IAD_Fatality_Evidence_Report_2026-12-12.pdf",
-    "pages": 42,
-    "sha256": "ca9ed3e5934167d57134b964c921ba59c319cb94de0fa765dc59251046f2c3df",
-    "date": "Revised 12 December · data through 11 December 2026",
-    "note": "306 headline-included records representing 555 fatality units. Legal issues and lead-party assignments are preliminary screening categories, not findings of violations or guilt."
+    "pages": 46,
+    "sha256": "d0389c209c2e89760f5037d72947bc928206403457adc84e6d5b7cf7f79403af",
+    "date": "Published 21 December 2026",
+    "note": "306 included records representing 555 fatalities. Legal issues and lead-party assignments are preliminary screening categories, not findings of violations or guilt. RESEARCH UPDATE supplement dated 21 December 2026 precedes the historical original; original page numbers remain printed.",
+    "original_edition_date": "Revised 12 December · data through 11 December 2026",
+    "publication_date": "2026-12-21"
   },
   {
     "slug": "weekly-briefing",
     "title": "Evidence briefing: 12–18 December",
     "source_filename": "Death_Tracker_Evidence_Briefing_2026-12-18.pdf",
-    "pages": 7,
-    "sha256": "995e94fada8a1957099f677fc58eaa1639a87198ee3ee5a54c449f2ed906e0e2",
-    "date": "18 December 2026",
-    "note": "Five selected developments, not five new fatalities. This briefing did not inspect the current tracker, reconcile its case statuses or calculate a new total."
+    "pages": 11,
+    "sha256": "8dc26cd78f6d1da05dce99cd6cff3e5eeaac129bac6e1bd6e5e339576e08541f",
+    "date": "Published 21 December 2026",
+    "note": "Five selected developments, not five new fatalities. The briefing examines developments rather than estimating additional deaths. RESEARCH UPDATE supplement dated 21 December 2026 precedes the historical original; original page numbers remain printed.",
+    "original_edition_date": "18 December 2026",
+    "publication_date": "2026-12-21"
   },
   {
     "slug": "fatality-evidence-current",
     "title": "Fatality evidence review — updated edition",
     "source_filename": "IAD_Fatality_Evidence_Report_2026-12-18.pdf",
-    "pages": 178,
-    "sha256": "3288e3c3e4a866d25470c4e41af79bbc8643a1fdf530c97fae81ffda0570cfdd",
-    "date": "18 December 2026",
-    "note": "562 represented deaths across 313 included records; preliminary legal screening."
+    "pages": 182,
+    "sha256": "826d48346fd236fd33016631d004de2d7938e7bdd15c48e7908f3962a8fc7421",
+    "date": "Published 21 December 2026",
+    "note": "562 represented deaths across 313 included records; preliminary legal screening. RESEARCH UPDATE supplement dated 21 December 2026 precedes the historical original; original page numbers remain printed.",
+    "original_edition_date": "18 December 2026",
+    "publication_date": "2026-12-21"
+  },
+  {
+    "slug": "fatality-evidence-2026-12-21",
+    "title": "Current fatality evidence review",
+    "source_filename": "IAD_Fatality_Evidence_Report_2026-12-21.pdf",
+    "pages": 116,
+    "sha256": "b74fc123a768a536795d641adf467fa143db422584ee3e3c0afb75d913b207d7",
+    "date": "Published 21 December 2026",
+    "note": "327 included records, 576 represented fatalities; public case evidence schedule.",
+    "original_edition_date": "21 December 2026",
+    "publication_date": "2026-12-21"
   }
 ]
