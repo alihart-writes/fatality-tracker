@@ -9,4 +9,4 @@ Upload all extracted files to the repository root, replacing matching files. His
 ## Contractor & financial network
 This edition includes contractor-network.html, linked in the main navigation and Resources. The interactive map covers 65 nodes, 77 documented relationships and 50 linked sources. It is a standalone companion, not a fatality-specific attribution or a change to the underlying register.
 
-To add the map without changing the currently deployed register: upload contractor-network.html and add a link to it in your existing index.html navigation. Use a relative link (href="contractor-network.html").
+To add the map without changing the currently deployed register: upload contractor-network.html and add a link to it in your existing index.html navigation. Use a relative link (href="contractor-network.html"). https://alihart-writes.github.io/fatality-tracker/contractor-network.html
