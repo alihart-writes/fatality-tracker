@@ -53,5 +53,16 @@
     "note": "327 included records, 576 represented fatalities; public case evidence schedule.",
     "original_edition_date": "21 December 2026",
     "publication_date": "2026-12-21"
+  },
+  {
+    "slug": "reconciliation",
+    "title": "Research update — 25 December 2026",
+    "source_filename": "Fatality_Tracker_Research_Update_2026-12-25.pdf",
+    "pages": 2,
+    "sha256": "d93dfe6d1dea9c0d6e0afc7ba6fd5ece3bc04c1a5d53581034153cd8ada7f43b",
+    "date": "Published 25 December 2026",
+    "note": "608 represented fatalities across 333 included records; 565 confirmed and 43 provisional under tracker classifications. Death-year allocation: 2025 — 110; 2026 — 247; unresolved — 251. The approximately 70 reported Honduras post-deportation killings are a provisional cohort estimate. Forty-three existing potentially overlapping records were conservatively reserved, leaving 27 provisionally included aggregate fatalities. The underlying roster is unavailable; overlap is not verified person by person. The estimates of 50 and 60 cover overlapping periods and are not additive.",
+    "original_edition_date": "25 December 2026",
+    "publication_date": "2026-12-25"
   }
 ]
