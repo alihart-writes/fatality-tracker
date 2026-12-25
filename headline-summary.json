@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-12-25",
+  "headline_fatalities": 609,
+  "included_records": 334,
+  "confirmed": 565,
+  "provisional": 44,
+  "death_year": {
+    "2025": 110,
+    "2026": 248,
+    "unresolved": 251
+  },
+  "primary_categories": {
+    "Custody / encounter": 111,
+    "Post-deportation": 92,
+    "Maritime / interdiction": 270,
+    "Detention/deportation-related nexus": 50,
+    "Post-release": 8,
+    "Foreign custody": 64,
+    "Mass-casualty": 14
+  },
+  "note": "Confirmed and provisional are tracker classifications; aggregate records may represent multiple deaths. Missing persons are not included."
+}
