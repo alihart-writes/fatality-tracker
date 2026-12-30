@@ -1,14 +1,25 @@
-# The Autonomous Archive — Fatality Tracker
+# Fatality tracker — 30 December 2026 headline update
 
-25 December 2026 publication. 609 represented fatalities across 334 included records; 565 confirmed and 44 provisional under tracker classifications. Death-year allocation: 2025 — 110; 2026 — 248; unresolved — 251.
+623 represented fatalities across 348 included records; 567 confirmed and 56 provisional under tracker classifications.
 
-The approximately 70 reported Honduras post-deportation killings are a provisional cohort estimate. Forty-three existing potentially overlapping records were conservatively reserved, leaving 27 provisionally included aggregate fatalities. The underlying roster is unavailable; overlap is not verified person by person. The estimates of 50 and 60 cover overlapping periods and are not additive.
+Confirmed and provisional fatalities both count toward the headline total. Provisional describes the evidence classification; it does not exclude a death from the count. Missing people with unconfirmed mortality and known duplicates remain outside the headline.
 
-Upload all extracted files to the repository root, replacing matching files. Historical publications remain unchanged. Updated public register CSV, confirmation-status field, Honduras cohort crosswalk and RSS release included. The earlier dated PDF supplement is preserved as a 608-death snapshot; reconciliation.html is the current 609-death edition.
+This is an update package. Extract the ZIP and upload its files to the fatality-tracker repository root, replacing matching files. Keep the existing companion network pages and historical publications. Commit the changes and wait for GitHub Pages deployment.
 
-## Contractor & financial network
-This edition includes contractor-network.html, linked in the main navigation and Resources. The interactive map covers 65 nodes, 77 documented relationships and 50 linked sources. It is a standalone companion, not a fatality-specific attribution or a change to the underlying register.
+The data JSON, inline register, public CSV, status filters, category breakdown, headline summary, research-page current labels and RSS entry agree. The source workbook was read without changes.
 
-To add the map without changing the currently deployed register: upload contractor-network.html and add a link to it in your existing index.html navigation. Use a relative link (href="contractor-network.html").
-[
-](https://alihart-writes.github.io/fatality-tracker/contractor-network.html)
+## Fatality map
+
+Open fatality-map.html. All 348 included records and all 623 represented deaths are mapped, with confirmation labels, source links, search and category filters. Approximate markers indicate the nearest supported locality, or a state/country/region anchor. The 201-death multi-region maritime aggregate is represented once, with no invented incident split. The map needs internet access for Leaflet and OpenStreetMap background tiles; its record list and CSV contain the complete coverage. The map location audit is in fatality-map-locations.csv. Geographic display anchors do not modify the source workbook.
+
+## Fatality map
+
+Open fatality-map.html. All 348 included records and all 623 represented deaths are mapped, with confirmation labels, source links, search and category filters. Approximate markers indicate the nearest supported locality, or a state/country/region anchor. The 201-death multi-region maritime aggregate is represented once, with no invented incident split. The map needs internet access for Leaflet and OpenStreetMap background tiles; its record list and CSV contain the complete coverage. The map location audit is in fatality-map-locations.csv. Geographic display anchors do not modify the source workbook.
+
+## Self-contained offline map
+
+Fatality_Map_Offline_2026-12-30.html includes its NASA basemap, red markers and all 348 records (623 represented deaths). Open the HTML in a browser, without internet. Search, filters, zoom, local data downloads, record details and printing work offline. External source links require internet only when clicked.
+
+## Collapsible updates
+
+The homepage Updates section starts closed. Select Show updates to expand the research updates and Hide updates to collapse them. The headline totals, map link and case register stay visible. The control uses native HTML and works without JavaScript.

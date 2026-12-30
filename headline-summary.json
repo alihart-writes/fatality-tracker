@@ -1,22 +1,26 @@
 {
-  "as_of": "2026-12-25",
-  "headline_fatalities": 609,
-  "included_records": 334,
-  "confirmed": 565,
-  "provisional": 44,
+  "as_of": "2026-12-30",
+  "headline_fatalities": 623,
+  "included_records": 348,
+  "confirmed": 567,
+  "provisional": 56,
+  "confirmed_records": 318,
+  "provisional_records": 30,
   "death_year": {
-    "2025": 110,
-    "2026": 248,
+    "2025": 111,
+    "2026": 261,
     "unresolved": 251
   },
   "primary_categories": {
     "Custody / encounter": 111,
-    "Post-deportation": 92,
+    "Post-deportation": 97,
     "Maritime / interdiction": 270,
-    "Detention/deportation-related nexus": 50,
-    "Post-release": 8,
-    "Foreign custody": 64,
-    "Mass-casualty": 14
+    "Detention/deportation-related nexus": 57,
+    "Mass-casualty": 14,
+    "Foreign custody": 66,
+    "Post-release": 8
   },
-  "note": "Confirmed and provisional are tracker classifications; aggregate records may represent multiple deaths. Missing persons are not included."
+  "note": "Confirmed and provisional fatalities both count toward the headline total. Provisional describes the evidence classification; it does not exclude a death from the count. Missing people with unconfirmed mortality and known duplicates remain outside the headline.",
+  "source": "Unified Master & Accountability Dossier, Fatality Register and Tracker Summary",
+  "source_modified_at": "2026-12-30T14:54:32.919Z"
 }
