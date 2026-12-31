@@ -4496,8 +4496,8 @@
     "location_basis": "Register location: Mexico; Cancún, Quintana Roo, Mexico",
     "region": "International",
     "sources": "https://www.cuballama.com/noticias/reportan-asesinato-de-cubano-en-mexico-tras-ser-deportado-de-ee-uu/",
-    "evidence": "Family-reported death shortly after reported U.S. deportation to Mexico.",
-    "limits": "Exact death date, identity confirmation, transfer decision and causation unresolved."
+    "evidence": "Family-reported death shortly after reported U.S. deportation to Mexico. | 30 December confirmation review: Family-reported death and recent removal were rechecked; Cuballama remains the principal attributable reporting. No independently identified recovered body, official death record or separate firsthand corroboration located; retain provisional.",
+    "limits": "Exact death date, identity confirmation, transfer decision and causation unresolved. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0128",
@@ -5720,14 +5720,14 @@
     "location_basis": "Register location: Honduras; Río Lindo, Cortés, Honduras",
     "region": "International",
     "sources": "https://www.elheraldo.hn/sucesos/hallan-flotando-rio-lindo-cortes-hombre-llegado-estados-unidos-desaparecido-BN23957240",
-    "evidence": "Found dead after reported recent return from Texas; formal removal not established.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "evidence": "Found dead after reported recent return from Texas; formal removal not established. | 30 December confirmation review: Corroborating press describes a recent return from the U.S.; this does not distinguish deportation from voluntary travel. Provisional nexus retained.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2025-EXR-002",
     "name": "Jocelynn Rojo Carranza",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Detention/deportation-related nexus",
     "date": "2025-02-08",
     "recorded_location": "Gainesville, Texas",
@@ -5737,9 +5737,9 @@
     "precision": "City / county proxy",
     "location_basis": "Register location: United States; Gainesville, Texas",
     "region": "United States",
-    "sources": "https://resources.finalsite.net/images/v1740607665/gainesvilleisdorg/i2hz125h7knpi5gmwa2y/InvestigationJocelynnRojoCarranzaFINAL.pdf\nhttps://www.kxii.com/2025/02/20/11-year-old-girl-dies-by-suicide-after-bullies-threatened-call-ice-her-family-2/",
-    "evidence": "School investigation substantiates bullying and immigration-related remarks; direct ICE involvement and sole causation not established.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://resources.finalsite.net/images/v1740607665/gainesvilleisdorg/i2hz125h7knpi5gmwa2y/InvestigationJocelynnRojoCarranzaFINAL.pdf\nhttps://www.kxii.com/2025/02/20/11-year-old-girl-dies-by-suicide-after-bullies-threatened-call-ice-her-family-2/\nhttps://theicelist.org/index.php?title=Death_of_Jocelynn_Rojo_Carranza",
+    "evidence": "School district's Feb 26 primary investigation confirms bullying affecting JRC and repeated ICE/deportation remarks that she heard and reported; district says the particular bus remarks were addressed to other students, not JRC directly. Family's immigration-related bullying allegation remains attributed. Confirmed death and documented immigration-related context under broad indirect scope; no finding that enforcement or bullying caused her death.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2025-EXR-003",
@@ -5755,9 +5755,9 @@
     "precision": "Country proxy; locality unresolved",
     "location_basis": "Register location: Honduras; Jamastrán / Danlí, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Reported homicide after recent U.S. return; removal pathway unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://proceso.hn/matan-a-ganadero-en-jamastran-el-paraiso/\nhttps://www.elpais.hn/ganadero-hondureno-regreso-de-ee-uu-para-trabajar-en-su-hacienda-y-fue-asesinado/",
+    "evidence": "Reported homicide after recent U.S. return; removal pathway unresolved. | 30 December confirmation review: Proceso Digital and El País corroborate identity and death and describe return from the U.S. to pursue agriculture and livestock farming; mechanism of return unestablished. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-004",
@@ -5773,9 +5773,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Honduras; Tocoa, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Reported homicide after recent U.S. return; formal removal unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.radiohrn.hn/samuel-alvarez-retornado-de-estados-unidos-es-asesinado-en-su-vivienda-en-tocoa-2026-02-22\nhttps://www.laprensa.hn/fotogalerias/sucesos/colon-tocoa-ultiman-mecanico-retornado-estados-unidos-FO29414472",
+    "evidence": "Reported homicide after recent U.S. return; formal removal unresolved. | 30 December confirmation review: HRN and La Prensa identify the deceased mechanic and recent U.S. return; no person-specific deportation or enforcement-pressure evidence recovered. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-005",
@@ -5792,8 +5792,8 @@
     "location_basis": "Register location: Mexico; Villahermosa, Tabasco, Mexico",
     "region": "International",
     "sources": "https://www.diariopresente.mx/elsoldelsureste/tragico-fallecimiento-de-turista-cubano-en-hotel/446600",
-    "evidence": "Found dead in hotel; apparent heart attack reported. Identity match to U.S. records and deportation history unproven; local reporting describes a tourist.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "evidence": "Found dead in hotel; apparent heart attack reported. Identity match to U.S. records and deportation history unproven; local reporting describes a tourist. | 30 December confirmation review: Local report identifies a Cuban visitor and death in a hotel; no reliable identity match to U.S. records or documented removal. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-006",
@@ -5809,9 +5809,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Honduras; Tocoa, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Reported homicide after recent U.S. return; return mechanism unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.elheraldo.hn/sucesos/matan-balazos-barbero-dentro-negocio-tocoa-colon-PF29680807\nhttps://tiempo.hn/sucesos/2026/03/11/matan-joven-barbero-tocoa-quien-era-como-ocurrio-crimen/",
+    "evidence": "Reported homicide after recent U.S. return; return mechanism unresolved. | 30 December confirmation review: El Heraldo and Tiempo corroborate death and describe recent U.S. return; no individual formal removal or documented enforcement pressure. Death reported March 10, 2026; exact date field not altered. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-007",
@@ -5827,9 +5827,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Honduras; Sulaco, Yoro, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Reported homicide and recent U.S. return; enforcement nexus unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.radiohrn.hn/policia-nacional-sale-a-la-luz-video-del-cartel-del-diablo-tras-quintuple-crimen-en-yoro-hay-victimas-identificadas-2026-03-13\nhttps://www.elheraldo.hn/fotogalerias/sucesos/luis-omar-aquino-rodriguez-victima-masacre-cartel-del-diablo-sulaco-yoro-honduras-FP29734537",
+    "evidence": "Reported homicide and recent U.S. return; enforcement nexus unresolved. | 30 December confirmation review: Police identification reported and recent U.S. return described by local reporting; return route and enforcement mechanism unverified. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-008",
@@ -5846,8 +5846,8 @@
     "location_basis": "Register location: Guatemala; Mixco, Guatemala",
     "region": "International",
     "sources": "https://www.soy502.com/articulo/hombre-recien-habia-vuelto-eeuu-fue-asesinado-mixco-102123\nhttps://www.prensalibre.com/ahora/guatemala/sucesos/hombre-muere-a-tiros-en-la-colonia-lo-de-bran-zona-6-de-mixco/",
-    "evidence": "Family reported recent U.S. return; formal removal or enforcement pressure not established.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "evidence": "Family reported recent U.S. return; formal removal or enforcement pressure not established. | 30 December confirmation review: Local reporting corroborates death and family account of recent U.S. return but does not establish how or why he returned. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-009",
@@ -5863,9 +5863,9 @@
     "precision": "Country proxy; locality unresolved",
     "location_basis": "Register location: Honduras; San Manuel, Cortés, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Early deportation reports conflict with later family accounts favoring voluntary travel; removal unverified.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://elperiodico.hn/2026/06/12/triple-crimen-en-restaurante-de-san-manuel-deja-luto-y-conmocion-en-cortes/",
+    "evidence": "Early deportation reports conflict with later family accounts favoring voluntary travel; removal unverified. | 30 December confirmation review: Fatality corroborated. Early removal reporting remains contradicted by more detailed family interviews describing planned voluntary travel. No removal documentation recovered. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-010",
@@ -5881,9 +5881,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Honduras; La Ceiba, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Two deaths reported; only one victim reportedly returned from the U.S.; attribution unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.radiohrn.hn/kevin-ruiz-kessler-castillo-doble-crimen-dentro-de-una-casa-en-la-ceiba-2026-08-24\nhttps://mntv.hn/asesinan-a-dos-jovenes-en-una-vivienda-ambos-habian-regresado-de-ee-uu.html",
+    "evidence": "Two deaths reported; only one victim reportedly returned from the U.S.; attribution unresolved. | 30 December confirmation review: HRN and local reporting corroborate mortality; MNTV attributes a recent U.S. return to Ruiz Sánchez, but reports differ and neither person-specific deportation mechanism nor pressure established. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-011",
@@ -5899,9 +5899,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Honduras; La Ceiba, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Two deaths reported; only one victim reportedly returned from the U.S.; attribution unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.radiohrn.hn/kevin-ruiz-kessler-castillo-doble-crimen-dentro-de-una-casa-en-la-ceiba-2026-08-24\nhttps://mntv.hn/asesinan-a-dos-jovenes-en-una-vivienda-ambos-habian-regresado-de-ee-uu.html",
+    "evidence": "Two deaths reported; only one victim reportedly returned from the U.S.; attribution unresolved. | 30 December confirmation review: HRN and local reporting corroborate mortality; inconsistent accounts of which decedent had returned. No individual removal mechanism established. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-012",
@@ -5917,9 +5917,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Honduras; Tegucigalpa, Honduras",
     "region": "International",
-    "sources": "",
-    "evidence": "Reported homicide after recent U.S. return; mechanism unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.radiohrn.hn/alan-moises-carcamo-retornado-de-ee-uu-murio-tiroteo-entre-dos-colonias-de-tegucigalpa-2026-09-17\nhttps://www.elpais.hn/dos-muertos-dejan-ataques-armados-registrados-en-distintos-sectores-de-tegucigalpa/",
+    "evidence": "Reported homicide after recent U.S. return; mechanism unresolved. | 30 December confirmation review: HRN and El País corroborate death and recent U.S. return reporting; no mechanism of return documented. Reported September 16, 2026 death; exact date field not altered. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-013",
@@ -5935,15 +5935,15 @@
     "precision": "Country proxy; locality unresolved",
     "location_basis": "Register location: Honduras; Sabá, Colón, Honduras",
     "region": "International",
-    "sources": "https://www.mp.hn/publicaciones/juez-decreta-prision-preventiva-a-salvadoreno-acusado-de-femicidio-en-saba/\nhttps://www.laprensa.hn/fotogalerias/sucesos/terrible-final-yesenia-alfaro-regreso-estados-unidos-ultimada-saba-colon-salvadoreno-capturado-crimen-KA32239300",
-    "evidence": "Authorities document death and pending criminal proceeding; recent U.S. return reported, enforcement pathway unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.mp.hn/publicaciones/juez-decreta-prision-preventiva-a-salvadoreno-acusado-de-femicidio-en-saba/\nhttps://www.laprensa.hn/fotogalerias/sucesos/terrible-final-yesenia-alfaro-regreso-estados-unidos-ultimada-saba-colon-salvadoreno-capturado-crimen-KA32239300\nhttps://www.elheraldo.hn/fotogalerias/sucesos/yesenia-alfaro-habia-regresado-ee-uu-terrible-final-saba-colon-detenido-salvadoreno-KH32240758",
+    "evidence": "Authorities document death and pending criminal proceeding; recent U.S. return reported, enforcement pathway unresolved. | 30 December confirmation review: Honduran prosecution and local reporting support identity and death; no evidence of formal removal or enforcement-driven return located. Provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-014",
     "name": "Paige Adamson",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Detention/deportation-related nexus",
     "date": "2026-10-18",
     "recorded_location": "Point Roberts, Washington",
@@ -5953,9 +5953,9 @@
     "precision": "City / county proxy",
     "location_basis": "Register location: United States; Point Roberts, Washington",
     "region": "United States",
-    "sources": "https://www.kuow.org/immigration/2026-10-27/an-innocent-mistake-canadian-woman-dies-in-border-town-amid-deportation-fears-in-wa-voter-fraud-case\nhttps://www.cascadiadaily.com/2026/oct/20/afraid-to-cross-border-for-medical-help-canadian-living-in-point-roberts-dies/",
-    "evidence": "Accidental fall with femur fracture and acute blood loss; family and attorney report fear of immigration consequences deterred medical travel. Causation unresolved.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.kuow.org/immigration/2026-10-27/an-innocent-mistake-canadian-woman-dies-in-border-town-amid-deportation-fears-in-wa-voter-fraud-case\nhttps://www.cascadiadaily.com/2026/oct/20/afraid-to-cross-border-for-medical-help-canadian-living-in-point-roberts-dies/\nhttps://globalnews.ca/news/12119310/canadian-woman-dies-us-fears-detained-us-border/",
+    "evidence": "KUOW reports accidental death determination by Whatcom County Medical Examiner; independent Cascadia Daily and attorney/family reporting document CBP questioning and pending immigration proceedings, with fear of border detention attributed to family and attorney. Confirmed mortality and documented indirect enforcement context; medical/legal contribution of fear remains unadjudicated.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-EXR-015",
@@ -5971,9 +5971,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: El Salvador; Izalco prison / hospital transfer, El Salvador",
     "region": "International",
-    "sources": "",
-    "evidence": "Family groups reported death during hospital transfer; official confirmation and U.S. nexus unresolved. Outside Jan–July cohort window.",
-    "limits": "No formal removal, causal responsibility or legal violation inferred."
+    "sources": "https://www.laprensagrafica.com/elsalvador/comision-pide-generar-un-listado-publico-de-personas-fallecidas-en-carceles-salvadorenas-20261127-0023.html",
+    "evidence": "Family groups reported death during hospital transfer; official confirmation and U.S. nexus unresolved. Outside Jan–July cohort window. | 30 December confirmation review: La Prensa Gráfica reports civil-society/family identification and prison-related death; no separately recovered primary death documentation or individual U.S. removal evidence. Retain provisional.",
+    "limits": "No formal removal, causal responsibility or legal violation inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "AGG-HN-2025-2026-POSTDEP-001",
@@ -5990,14 +5990,14 @@
     "location_basis": "Register location: Honduras; Multiple locations; individual event locations unresolved · Honduras",
     "region": "International",
     "sources": "https://www.thenewhumanitarian.org/news-feature/2026/12/21/honduras-trumps-deportation-policies-leave-dozens-dead",
-    "evidence": "Approximate IUDPAS figure of 70 since January 2025 through November 2026, as reported by The New Humanitarian Dec 21. Conservatively reserve 43 already-included potentially overlapping person records (33 confirmed post-deportation killing records and 10 provisional or unresolved cases) to minimize double counting; residual 27. Not 27 independently verified people or a precise minimum. 50 HRW and 60 Cattrachas through Aug 2026 overlap; never sum. Person-level attribution, records and precise date allocation unresolved. Pseudonym Carlos in source not counted separately. Reconcile when roster is obtained.",
-    "limits": "Cohort-level post-deportation association; individual nexus unresolved. No legal causation or responsibility inferred."
+    "evidence": "Approximate IUDPAS figure of 70 since January 2025 through November 2026, as reported by The New Humanitarian Dec 21. Conservatively reserve 43 already-included potentially overlapping person records (33 confirmed post-deportation killing records and 10 provisional or unresolved cases) to minimize double counting; residual 27. Not 27 independently verified people or a precise minimum. 50 HRW and 60 Cattrachas through Aug 2026 overlap; never sum. Person-level attribution, records and precise date allocation unresolved. Pseudonym Carlos in source not counted separately. Reconcile when roster is obtained. | 30 December confirmation review: IUDPAS estimate is attributed in The New Humanitarian; the underlying individual roster remains unavailable, and overlap with prior registered persons cannot be resolved. Net 27 remains a provisional aggregate; no claim of person-level confirmation.",
+    "limits": "Cohort-level post-deportation association; individual nexus unresolved. No legal causation or responsibility inferred. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0145",
     "name": "Nelson Alexis Castillo",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Post-deportation",
     "date": "2026-12-23 (found dead; exact date unresolved)",
     "recorded_location": "Chameleconcito, Puerto Cortés, Cortés, Honduras",
@@ -6007,15 +6007,15 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Honduras; Chameleconcito, Puerto Cortés, Cortés, Honduras",
     "region": "International",
-    "sources": "https://www.elheraldo.hn/sucesos/hondureno-deportado-hallado-muerto-puerto-cortes-tenia-disparo-cabeza-MB33017209\nhttps://www.laprensa.hn/sucesos/hondureno-recien-deportado-hallado-muerto-puerto-cortes-FA33007121",
-    "evidence": "Honduran outlets reported that Nelson Alexis Castillo, approximately 47, was found dead in Puerto Cortés on December 23. El Heraldo reported that his brother identified him and said he had been deported from the United States. La Prensa reported a recent deportation and forensic response.",
-    "limits": "Moderate removal nexus; no causal finding or agency responsibility established. The reported death falls after the November cutoff of the existing Honduras cohort estimate."
+    "sources": "https://www.elheraldo.hn/sucesos/hondureno-deportado-hallado-muerto-puerto-cortes-tenia-disparo-cabeza-MB33017209\nhttps://www.laprensa.hn/sucesos/hondureno-recien-deportado-hallado-muerto-puerto-cortes-FA33007121\nhttps://proceso.hn/asesinan-a-hombre-que-fue-deportado-al-pais-en-puerto-cortes/\nhttps://hch.tv/recien-deportado-y-asesinado-identifican-a-hombre-ultimado-en-puerto-cortes/\nhttps://www.elpais.hn/matan-a-balazos-a-un-hondureno-deportado-en-puerto-cortes/",
+    "evidence": "El Heraldo directly attributes U.S. return to his identifying brother; HCH, La Prensa, Proceso Digital and El País independently corroborate identity/death and reported deportation. Consistent with established person-level post-deportation reporting standard; formal removal and forensic documents remain pending. No causal attribution.",
+    "limits": "Moderate removal nexus; no causal finding or agency responsibility established. The reported death falls after the November cutoff of the existing Honduras cohort estimate. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0146",
     "name": "Jorge Alberto Chiu Hernández",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Detention/deportation-related nexus",
     "date": "2026-12-14",
     "recorded_location": "Jiménez–Torreón highway, Mexico (exact jurisdiction pending)",
@@ -6026,14 +6026,14 @@
     "location_basis": "Register location: Mexico; Jiménez–Torreón highway, Mexico (exact jurisdiction pending)",
     "region": "International",
     "sources": "https://www.tunota.com/mundo/queria-rencontrarse-con-sus-hijos-hondureno-encontrado-sin-vida-mexico-2026-12-19\nhttps://www.laprensa.hn/mundo/hondureno-muere-mexico-intentaba-reencontrarse-hijos-estados-unidos-MP32975339\nhttps://www.elheraldo.hn/hondurenosenelmundo/jorge-alberto-chiu-hondureno-deportado-murio-tras-accidente-mexico-DA32984171",
-    "evidence": "Honduran father, age 23. TuNota and La Prensa Dec 19 and El Heraldo Dec 20 report he had been deported from the U.S. approximately one year earlier and died in a road crash in Mexico while attempting to return to his children in the United States. TuNota identifies Dec 14 as date found dead; exact death date and crash jurisdiction require confirmation. Moderate nexus: reported prior removal and family reunification motivation; no documented U.S. agency involvement in the crash. Classified as indirect enforcement-related nexus rather than a direct enforcement death; post-deportation analytical flag retained. Non-homicide in Mexico, after November cohort cutoff; no overlap with Honduras homicide remainder. Recover removal, Mexican crash/forensic and consular repatriation records.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported found deceased 2026-12-14; exact crash/death date pending."
+    "evidence": "La Prensa, El Heraldo and TuNota consistently identify the deceased, reported U.S. deportation and attempted family reunification. Confirmed under existing published person-level reporting standard; no assertion that enforcement directly caused the road death. Official removal, crash and death records pending.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported found deceased 2026-12-14; exact crash/death date pending. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0147",
     "name": "Ruddy Antonio García Maldonado",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Post-deportation",
     "date": "2026-12-24",
     "recorded_location": "Barrio Brisas Sanmarqueñas, San Marcos, Ocotepeque, Honduras",
@@ -6043,9 +6043,9 @@
     "precision": "Country proxy; locality unresolved",
     "location_basis": "Register location: Honduras; Barrio Brisas Sanmarqueñas, San Marcos, Ocotepeque, Honduras",
     "region": "International",
-    "sources": "https://proceso.hn/joven-recien-deportado-de-eeuu-es-asesinado-en-san-marcos-ocotepeque/\nhttps://www.elheraldo.hn/sucesos/asesinan-hombre-deportado-horas-despues-de-reencontrarse-padre-ocotepeque-GB33017724\nhttps://hch.tv/ruddy-antonio-garcia-asesinado-ocotepeque/",
-    "evidence": "Age approximately 29–30; found dead on Dec 24 after recent reported U.S. deportation. Several Honduran outlets quote or refer to his father's account of returning to find him dead after a brief reunion; reported prior threats unverified. Police responded and forensic recovery was anticipated. U.S. removal date and agency, official identity/death records, motive and any causal link unresolved. Moderate nexus; provisional headline inclusion. December death falls outside the Jan 2025–Nov 2026 IUDPAS homicide cohort; no adjustment to its provisional remainder.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Death reported on 2026-12-24; forensic certification pending."
+    "sources": "https://proceso.hn/joven-recien-deportado-de-eeuu-es-asesinado-en-san-marcos-ocotepeque/\nhttps://www.elheraldo.hn/sucesos/asesinan-hombre-deportado-horas-despues-de-reencontrarse-padre-ocotepeque-GB33017724\nhttps://hch.tv/ruddy-antonio-garcia-asesinado-ocotepeque/\nhttps://www.elpais.hn/hondureno-recien-deportado-es-encontrado-sin-vida-en-una-cuarteria-de-ocotepeque/\nhttps://elmundo.hn/hondureno-deportado-de-ee-uu-es-asesinado-en-ocotepeque-tras-reencontrarse-con-su-padre/",
+    "evidence": "Family account of immediate reunion and recent U.S. deportation is reported by multiple Honduran outlets, with corroborating death reporting from Proceso Digital, El Heraldo and El País. Confirmed under existing person-level published reporting standard. Formal removal and forensic records and motive remain unresolved.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Death reported on 2026-12-24; forensic certification pending. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0148",
@@ -6097,9 +6097,9 @@
     "precision": "Nearest named locality / area proxy",
     "location_basis": "Register location: Mexico; Palenque, Chiapas",
     "region": "International",
-    "sources": "https://www.cuballama.com/noticias/joven-cubano-deportado-de-ee-uu-es-hallado-sin-vida-en-mexico/\nhttps://www.periodicocubano.com/hallaron-muerto-en-mexico-a-un-joven-cubano-que-fue-deportado-de-eeuu/",
-    "evidence": "Age 30; sources report deportation from the United States to Mexico and recovery deceased near Palenque. Sources may share reporting; official removal and forensic records pending.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Recovery reported February 12; February 20 also appears in reporting; exact death date unresolved."
+    "sources": "https://www.cuballama.com/noticias/joven-cubano-deportado-de-ee-uu-es-hallado-sin-vida-en-mexico/\nhttps://www.periodicocubano.com/hallaron-muerto-en-mexico-a-un-joven-cubano-que-fue-deportado-de-eeuu/\nhttps://latravesia.eltoque.com/fallecidos",
+    "evidence": "Age 30; sources report deportation from the United States to Mexico and recovery deceased near Palenque. Sources may share reporting; official removal and forensic records pending. | 30 December confirmation review: El Toque lists the death, but attributes evidence to the same underlying activist/social-media report as Cuballama; date and age conflict. Independent person-level removal confirmation not obtained. Provisional.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Recovery reported February 12; February 20 also appears in reporting; exact death date unresolved. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0151",
@@ -6116,14 +6116,14 @@
     "location_basis": "Register location: United States; Arizona desert; recovery location unresolved",
     "region": "United States",
     "sources": "https://nexos.com.sv/deportado-y-muere-en-el-desierto-de-arizona-cuando-intentaba-regresar-con-su-familia/",
-    "evidence": "Family reporting links prior deportation and attempted return. Provisional inclusion approved; possible overlap with unidentified July Arizona migrant-remains cohort must be reconciled against recovery/medical-examiner identifiers. No positive duplicate match identified.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. August 9 report date only; exact death/recovery date pending."
+    "evidence": "Family reporting links prior deportation and attempted return. Provisional inclusion approved; possible overlap with unidentified July Arizona migrant-remains cohort must be reconciled against recovery/medical-examiner identifiers. No positive duplicate match identified. | 30 December confirmation review: Nexos family reporting remains the only matched attributable public source; official medical-examiner/recovery identity and cohort disambiguation pending. Provisional; potential overlap remains flagged.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. August 9 report date only; exact death/recovery date pending. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0152",
     "name": "Kenneth Richard Sok",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Detention/deportation-related nexus",
     "date": "2026-07-10",
     "recorded_location": "Blythe, California",
@@ -6133,16 +6133,16 @@
     "precision": "City / county proxy",
     "location_basis": "Register location: United States; Blythe, California",
     "region": "United States",
-    "sources": "https://lbpost.com/news/crime/hit-and-run-bicyclist-long-beach-shot-border-patrol-blythe/\nhttps://www.kawc.org/news/2026-07-16/cbp-confirms-fatality-after-shooting-incident-that-injured-yuma-agent",
-    "evidence": "Age 39; CBP involvement and death reported. Immigration-enforcement purpose not established; broader enforcement nexus provisionally included at user direction.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending."
+    "sources": "https://lbpost.com/news/crime/hit-and-run-bicyclist-long-beach-shot-border-patrol-blythe/\nhttps://www.kawc.org/news/2026-07-16/cbp-confirms-fatality-after-shooting-incident-that-injured-yuma-agent\nhttps://www.cbsnews.com/losangeles/news/long-beach-hit-and-run-driver-killed-police-shooting/",
+    "evidence": "Long Beach Police identification corroborated by Long Beach Post reporting citing CBP sector leadership, CBS reporting and existing KAWC agency confirmation. Confirmed death during a CBP enforcement encounter under broad agency scope; immigration-specific purpose and citizenship unestablished. No legal finding concerning force.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0153",
     "name": "Nelson Davian Portillo Martínez",
     "deaths": 1,
-    "status": "Provisional",
-    "category": "Detention/deportation-related nexus",
+    "status": "Confirmed",
+    "category": "Mass-casualty",
     "date": "2026-05-10",
     "recorded_location": "Laredo, Texas",
     "map_location": "Laredo, Texas",
@@ -6151,16 +6151,16 @@
     "precision": "City / county proxy",
     "location_basis": "Register location: United States; Laredo, Texas",
     "region": "United States",
-    "sources": "https://www.telemundolaredo.tv/2026/05/13/habla-padre-de-menor-muerto-en-un-vagn-de-tren-en-laredo/\nhttps://www.kgns.tv/2026/05/14/father-speaks-out-after-son-dies-union-pacific-shipping-container/",
-    "evidence": "Age 14; family reported voluntary departure in 2025 and attempted return. Prior deportation or enforcement pressure not established. Provisional broad migration nexus; distinct person in existing incident.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. May 10 recovery; exact death date May 9–10 uncertain."
+    "sources": "https://www.telemundolaredo.tv/2026/05/13/habla-padre-de-menor-muerto-en-un-vagn-de-tren-en-laredo/\nhttps://www.kgns.tv/2026/05/14/father-speaks-out-after-son-dies-union-pacific-shipping-container/\nhttps://tnh.gob.hn/television/cancilleria-confirma-muerte-de-migrantes-hondurenos-en-vagon-de-tren-en-texas\nhttps://www.justice.gov/usao-wdtx/pr/11-charged-homeland-security-task-force-investigation-relating-aliens-found-dead",
+    "evidence": "Honduran consular authority confirmed identity and mortality through national television; DOJ release confirms broader migration-related fatal cluster. Father's reporting refers to voluntary departure; whether formal immigration-law departure or enforcement pressure is unresolved. Confirmed as migration-related cluster member, not as confirmed deportee.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. May 10 recovery; exact death date May 9–10 uncertain. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0154",
     "name": "Nereo Aguilar García",
     "deaths": 1,
-    "status": "Provisional",
-    "category": "Detention/deportation-related nexus",
+    "status": "Confirmed",
+    "category": "Mass-casualty",
     "date": "2026-05-11",
     "recorded_location": "Bexar County, Texas",
     "map_location": "Bexar County, Texas",
@@ -6169,16 +6169,16 @@
     "precision": "City / county proxy",
     "location_basis": "Register location: United States; Bexar County, Texas",
     "region": "United States",
-    "sources": "https://www.kgns.tv/2026/05/14/man-found-dead-near-bexar-county-railroad-tracks-identified/",
-    "evidence": "Age 49; identified after recovery near railroad tracks May 11. Related cluster, separate recovery incident; prior removal not established. Provisional broad nexus.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. May 11 recovery date; exact death date unresolved."
+    "sources": "https://www.kgns.tv/2026/05/14/man-found-dead-near-bexar-county-railroad-tracks-identified/\nhttps://www.expressnews.com/news/article/body-found-pue-wolf-railroad-tracks-22253722.php\nhttps://www.justice.gov/usao-wdtx/pr/11-charged-homeland-security-task-force-investigation-relating-aliens-found-dead",
+    "evidence": "Bexar County medical examiner identifies deceased; sheriff linked death to Laredo migration incident and July DOJ indictment establishes the broader related fatal incident. Confirmed cluster member; individual prior removal and direct agency causation unestablished.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. May 11 recovery date; exact death date unresolved. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0155",
     "name": "Unidentified Mexican woman (age 29; Laredo railcar)",
     "deaths": 1,
-    "status": "Provisional",
-    "category": "Detention/deportation-related nexus",
+    "status": "Confirmed",
+    "category": "Mass-casualty",
     "date": "2026-05-10",
     "recorded_location": "Laredo, Texas",
     "map_location": "Laredo, Texas",
@@ -6187,9 +6187,9 @@
     "precision": "City / county proxy",
     "location_basis": "Register location: United States; Laredo, Texas",
     "region": "United States",
-    "sources": "https://www.kgns.tv/2026/05/11/webb-co-medical-examiner-provides-update-train-boxcar-deaths/\nhttps://www.univision.com/local/san-antonio-kwex/se-entrega-fugitiva-karina-garcia-muerte-inmigrantes-vagon-tren-laredo-texas",
-    "evidence": "Medical examiner reporting identifies a distinct 29-year-old Mexican woman; name and any previous removal unresolved. Provisional broad nexus.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. May 10 recovery date; exact death date May 9–10 uncertain."
+    "sources": "https://www.kgns.tv/2026/05/11/webb-co-medical-examiner-provides-update-train-boxcar-deaths/\nhttps://www.univision.com/local/san-antonio-kwex/se-entrega-fugitiva-karina-garcia-muerte-inmigrantes-vagon-tren-laredo-texas\nhttps://apnews.com/article/fdf03f56b3496f6ac063fa6337ce5ccb\nhttps://www.justice.gov/usao-wdtx/pr/11-charged-homeland-security-task-force-investigation-relating-aliens-found-dead",
+    "evidence": "Webb County medical examiner's reported autopsy and AP reporting confirm distinct Mexican woman, age 29, and accidental hyperthermia death. DOJ release corroborates migration-related cluster. Public full name and prior removal unestablished. Confirmed as cluster member, not deportee.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. May 10 recovery date; exact death date May 9–10 uncertain. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0156",
@@ -6205,15 +6205,15 @@
     "precision": "Country proxy; locality unresolved",
     "location_basis": "Register location: Honduras; Dulce Nombre de Culmí, Olancho",
     "region": "International",
-    "sources": "https://www.laprensa.hn/sucesos/asesinan-pareja-dentro-casa-dulce-nombre-culmi-olancho-LH31272779",
-    "evidence": "Partner of Ronald Banegas (P-2026-0097); reported killed in same incident. Personal deportation and causal connection not established. Provisional indirect nexus; not added to the Honduras post-deportation cohort as a documented deportee.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending."
+    "sources": "https://www.laprensa.hn/sucesos/asesinan-pareja-dentro-casa-dulce-nombre-culmi-olancho-LH31272779\nhttps://www.elheraldo.hn/sucesos/sicarios-armados-llegaron-hasta-su-casa-iris-ronald-la-pareja-asesinada-olancho-LH31273811",
+    "evidence": "Partner of Ronald Banegas (P-2026-0097); reported killed in same incident. Personal deportation and causal connection not established. Provisional indirect nexus; not added to the Honduras post-deportation cohort as a documented deportee. | 30 December confirmation review: El Heraldo corroborates identity under fuller reported name Iris Idalia Amador Cardona. Reporting attributes recent U.S. deportation to her partner, not her. No individual return history or immigration-linked motive established. Retain provisional nexus; no independent post-deportation cohort addition.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2025-REVIEW-001",
     "name": "Unidentified Mexican man (age 37; El Cenizo)",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Detention/deportation-related nexus",
     "date": "2025-08-02",
     "recorded_location": "Near El Cenizo, Texas",
@@ -6223,15 +6223,15 @@
     "precision": "City / county proxy",
     "location_basis": "Register location: United States; Near El Cenizo, Texas",
     "region": "United States",
-    "sources": "https://www.justice.gov/usao-sdtx/pr/mexican-national-sentenced-cartel-linked-smuggling-resulting-death",
-    "evidence": "DOJ confirms death; age 37. Direct enforcement or removal connection not established; provisional broad migration nexus.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported August 1–2, 2025; exact death date uncertain."
+    "sources": "https://www.justice.gov/usao-sdtx/pr/mexican-national-sentenced-cartel-linked-smuggling-resulting-death\nhttps://www.kgns.tv/2026/03/14/mexican-citizen-sentenced-cartel-linked-smuggling-death-near-laredo/",
+    "evidence": "DOJ sentencing release establishes reported death, heat stroke, border-crossing migration context and related law-enforcement apprehension of the group; KGNS corroborates official account. Confirmed as broader border-migration/enforcement nexus, not direct custody, use-of-force or established enforcement causation.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported August 1–2, 2025; exact death date uncertain. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0157",
     "name": "Bergeline (Haitian child)",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Foreign custody",
     "date": "2026-02-24",
     "recorded_location": "Casa Pato DIF migrant transit facility, San Raymundo Jalpan, Oaxaca",
@@ -6241,15 +6241,15 @@
     "precision": "Country proxy; locality unresolved",
     "location_basis": "Register location: Mexico; Casa Pato DIF migrant transit facility, San Raymundo Jalpan, Oaxaca",
     "region": "International",
-    "sources": "https://portal.fgeo.gob.mx/index.php/archivos/noticias/boletin-2224-dos-personas-quedan-a-disposicion-de-fiscalia-de-oaxaca-por-fallecimiento-de-dos-ninas-haitianas-en-casa-de-transito-del-dif\nhttps://www.nmas.com.mx/sociedad/migracion/denuncia-familia-de-ninas-haitianas-que-murieron-en-albergue-irregularidades-en-gestion-de-caso/",
-    "evidence": "Haitian sisters, each separately represented. Family reports age six; earlier reports give conflicting ages of four/five. Death in migrant transit facility documented by prosecutor and media; individual U.S. removal/agency nexus not established. Provisional inclusion at user direction.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending."
+    "sources": "https://portal.fgeo.gob.mx/index.php/archivos/noticias/boletin-2224-dos-personas-quedan-a-disposicion-de-fiscalia-de-oaxaca-por-fallecimiento-de-dos-ninas-haitianas-en-casa-de-transito-del-dif\nhttps://www.nmas.com.mx/sociedad/migracion/denuncia-familia-de-ninas-haitianas-que-murieron-en-albergue-irregularidades-en-gestion-de-caso/\nhttps://portal.fgeo.gob.mx/index.php/archivos/noticias/boletin-2225-fiscalia-de-oaxaca-detiene-a-jefe-de-departamento-del-dif-suman-tres-personas-a-disposicion-ministerial-por-fallecimiento-de-ninas",
+    "evidence": "Oaxaca prosecutor bulletins confirm both deaths at government migrant transit facility; N+ family reporting names each child and describes police transfer to the Mexican immigration authority. Confirmed death in foreign migration-related custody under user-approved international scope. Individual U.S. removal/agency link not established; no U.S. causal attribution.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   },
   {
     "id": "P-2026-0158",
     "name": "Bergelande (Haitian child)",
     "deaths": 1,
-    "status": "Provisional",
+    "status": "Confirmed",
     "category": "Foreign custody",
     "date": "2026-02-24",
     "recorded_location": "Casa Pato DIF migrant transit facility, San Raymundo Jalpan, Oaxaca",
@@ -6259,8 +6259,8 @@
     "precision": "Country proxy; locality unresolved",
     "location_basis": "Register location: Mexico; Casa Pato DIF migrant transit facility, San Raymundo Jalpan, Oaxaca",
     "region": "International",
-    "sources": "https://portal.fgeo.gob.mx/index.php/archivos/noticias/boletin-2224-dos-personas-quedan-a-disposicion-de-fiscalia-de-oaxaca-por-fallecimiento-de-dos-ninas-haitianas-en-casa-de-transito-del-dif\nhttps://www.nmas.com.mx/sociedad/migracion/denuncia-familia-de-ninas-haitianas-que-murieron-en-albergue-irregularidades-en-gestion-de-caso/",
-    "evidence": "Haitian sisters, each separately represented. Family reports age six; earlier reports give conflicting ages of four/five. Death in migrant transit facility documented by prosecutor and media; individual U.S. removal/agency nexus not established. Provisional inclusion at user direction.",
-    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending."
+    "sources": "https://portal.fgeo.gob.mx/index.php/archivos/noticias/boletin-2224-dos-personas-quedan-a-disposicion-de-fiscalia-de-oaxaca-por-fallecimiento-de-dos-ninas-haitianas-en-casa-de-transito-del-dif\nhttps://www.nmas.com.mx/sociedad/migracion/denuncia-familia-de-ninas-haitianas-que-murieron-en-albergue-irregularidades-en-gestion-de-caso/\nhttps://portal.fgeo.gob.mx/index.php/archivos/noticias/boletin-2225-fiscalia-de-oaxaca-detiene-a-jefe-de-departamento-del-dif-suman-tres-personas-a-disposicion-ministerial-por-fallecimiento-de-ninas",
+    "evidence": "Oaxaca prosecutor bulletins confirm both deaths at government migrant transit facility; N+ family reporting names each child and describes police transfer to the Mexican immigration authority. Confirmed death in foreign migration-related custody under user-approved international scope. Individual U.S. removal/agency link not established; no U.S. causal attribution.",
+    "limits": "Death confirmation and the immigration or enforcement nexus are separate assessments. Reported death date; formal death documentation pending. Confirmation within tracker scope does not establish direct U.S. enforcement causation, individual deportation, or legal liability."
   }
 ]

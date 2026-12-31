@@ -1,16 +1,12 @@
-# Fatality tracker — 30 December 2026 headline update
+# Fatality tracker — 30 December 2026 confirmation update
 
-623 represented fatalities across 348 included records; 567 confirmed and 56 provisional under tracker classifications.
+623 represented fatalities across 348 included records; 579 confirmed and 44 provisional under tracker classifications.
 
 Confirmed and provisional fatalities both count toward the headline total. Provisional describes the evidence classification; it does not exclude a death from the count. Missing people with unconfirmed mortality and known duplicates remain outside the headline.
 
 This is an update package. Extract the ZIP and upload its files to the fatality-tracker repository root, replacing matching files. Keep the existing companion network pages and historical publications. Commit the changes and wait for GitHub Pages deployment.
 
-The data JSON, inline register, public CSV, status filters, category breakdown, headline summary, research-page current labels and RSS entry agree. The source workbook was read without changes.
-
-## Fatality map
-
-Open fatality-map.html. All 348 included records and all 623 represented deaths are mapped, with confirmation labels, source links, search and category filters. Approximate markers indicate the nearest supported locality, or a state/country/region anchor. The 201-death multi-region maritime aggregate is represented once, with no invented incident split. The map needs internet access for Leaflet and OpenStreetMap background tiles; its record list and CSV contain the complete coverage. The map location audit is in fatality-map-locations.csv. Geographic display anchors do not modify the source workbook.
+The data JSON, inline register, public CSV, status filters, category breakdown, headline summary, research-page current labels and RSS entry agree. The latest workbook was used as the authority; this website update does not alter the workbook. Twelve cases were upgraded to confirmed and all 44 provisional fatalities remain counted. Historical PDFs and earlier RSS entries retain their original dated figures.
 
 ## Fatality map
 

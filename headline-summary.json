@@ -2,10 +2,10 @@
   "as_of": "2026-12-30",
   "headline_fatalities": 623,
   "included_records": 348,
-  "confirmed": 567,
-  "provisional": 56,
-  "confirmed_records": 318,
-  "provisional_records": 30,
+  "confirmed": 579,
+  "provisional": 44,
+  "confirmed_records": 330,
+  "provisional_records": 18,
   "death_year": {
     "2025": 111,
     "2026": 261,
@@ -15,12 +15,13 @@
     "Custody / encounter": 111,
     "Post-deportation": 97,
     "Maritime / interdiction": 270,
-    "Detention/deportation-related nexus": 57,
-    "Mass-casualty": 14,
+    "Detention/deportation-related nexus": 54,
+    "Mass-casualty": 17,
     "Foreign custody": 66,
     "Post-release": 8
   },
   "note": "Confirmed and provisional fatalities both count toward the headline total. Provisional describes the evidence classification; it does not exclude a death from the count. Missing people with unconfirmed mortality and known duplicates remain outside the headline.",
   "source": "Unified Master & Accountability Dossier, Fatality Register and Tracker Summary",
-  "source_modified_at": "2026-12-30T14:54:32.919Z"
+  "source_modified_at": "2026-12-31T02:00:31.138Z",
+  "confirmation_review": "All 30 formerly provisional records reviewed; 12 upgraded to confirmed; 17 individual provisional records and the 27-death provisional Honduras net estimate remain. The headline is unchanged. Three rail-related records are classified as cluster members; two foreign-custody records are confirmed under the international migration-custody scope. Confirmation does not establish direct U.S. causation."
 }
